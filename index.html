@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pages — sujets variés</title>
+<style>
+:root{--bleu:#000091;--rouge:#E1000F;--ink:#1c1e2b;--muted:#5c5f6e;--bg:#f5f6fa;--card:#ffffff;--line:#e3e5ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px 70px}
+a{color:var(--bleu)}
+.hero{background:linear-gradient(135deg,#000091 0%,#2626a8 60%,#3d3dc4 100%);color:#fff;padding:40px 20px 34px}
+.hero .wrap{padding-bottom:0}
+.hero h1{margin:0 0 8px;font-size:1.9em;letter-spacing:-.01em}
+.hero p{margin:4px 0;opacity:.92;max-width:70ch}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 12px;font-size:.8em;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 2px 10px rgba(10,10,60,.06);text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:var(--bleu);box-shadow:0 4px 16px rgba(10,10,60,.12)}
+.card h2{margin:0 0 6px;font-size:1.1em;color:var(--bleu)}
+.card p{margin:0 0 10px;font-size:.9em;color:var(--muted)}
+.card .go{font-size:.85em;font-weight:700;color:var(--bleu)}
+.note{font-size:.83em;color:var(--muted);margin-top:26px}
+footer{color:var(--muted);font-size:.85em;margin-top:50px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Pages statiques</span>
+    <h1>Pages — des sujets variés</h1>
+    <p>Petites pages autonomes, construites à partir de données publiques : chiffres, comparaisons et visualisations. Aucun serveur, aucun script tiers — juste des fichiers HTML.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <a class="card" href="depense-francaise/">
+      <h2>💶 Les dépenses publiques de la France</h2>
+      <p>Combien la France dépense-t-elle, et pour quoi ? Tous les domaines (santé, défense, éducation, culture…) pour 2023, 2024 et 2025, en euros et en % du PIB — d'après l'INSEE, l'Insee Première et le FMI.</p>
+      <span class="go">Voir la page →</span>
+    </a>
+    <!-- Ajouter une nouvelle page ici : un dossier + une carte de ce type. -->
+  </div>
+
+  <p class="note">Nouveaux sujets à venir : sport, modèles d'IA locaux, économie…</p>
+
+  <footer>Chaque page est un fichier HTML autonome, hébergé gratuitement via GitHub Pages.</footer>
+</main>
+</body>
+</html>
